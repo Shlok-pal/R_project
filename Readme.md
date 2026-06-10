@@ -7,7 +7,7 @@ An end-to-end Data Engineering and Analytics project that automatically collects
 The Nepali Job Portal Scraper Platform helps job seekers, students, recruiters, and analysts understand the current job market in Nepal through automated data collection and analytics.Used the API for fetching the real time job avaliable in the platform like mero job.
 
 ## links
-https://nepali-job-scraper.streamlit.app/
+https://rproject-jmmclbv4cza2rvrpfwhmgz.streamlit.app/
 
 
 The platform performs:
@@ -143,7 +143,7 @@ python scheduler/auto_scraper.py
 
 Clone the repository:
 
-git clone https://github.com/renu-j/Nepali-Job-Portal-Scraper-.git
+git clone https://github.com/Shlok-pal/R_project.git
 
 cd Nepali-Job-Portal-Scraper
 
